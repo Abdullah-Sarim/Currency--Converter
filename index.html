@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currency Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section>
+      <div class="main-container">
+        <h1>Currency Converter</h1>
+        <div class="input-container">
+          <input class="amount" type="number" value="1" min="1"/>
+          <select class="fromCurrency">
+            <!-- <option value="INR">INR</option>         
+            <option value="USD">USD</option> -->
+          </select>
+        </div>  
+
+        <div class="arrow">↓ </div> 
+        
+        <div class="output-container">
+           <input class="convertedAmount" />
+           <select class="toCurrency">
+            <!-- <option value="INR">INR</option>
+            <option value="USD">USD</option>     -->
+          </select>
+        </div>
+
+        <div class="result">1 USD = 86 INR</div>
+        <button class="btn">Swap Currencies</button> 
+
+      </div>
+    </section>
+  </main>
+  <script type="module" src="script.js" ></script>
+</body>
+</html>
